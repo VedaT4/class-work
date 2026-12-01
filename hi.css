@@ -1,0 +1,15 @@
+@import url('https://googleapis.com');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Roboto';
+}
+
+img{
+    max-height: 40vh;
+    max-width: 30vw;
+}
