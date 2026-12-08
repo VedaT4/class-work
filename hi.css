@@ -1,15 +1,45 @@
-@import url('https://googleapis.com');
+@import url("https://googleapis.com");
 
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-body{
-    font-family: 'Roboto';
+body {
+  font-family: "Roboto";
 }
 
-img{
-    max-height: 40vh;
-    max-width: 30vw;
+h1 {
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sub-div {
+  border: 10px;
+  padding: 10px;
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.card {
+  padding: 10px;
+  max-width: 40%;
+}
+
+img {
+  height: 90%;
+  width: 100%;
+  opacity: 1;
+}
+
+img:hover {
+  opacity: 0.5;
+  box-shadow: 5px 5px 3px green;
 }
