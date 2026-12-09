@@ -1,18 +1,29 @@
-@import url("https://googleapis.com");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 * {
   margin: 0;
   padding: 0;
+  color: bisque;
+  background-color: cadetblue;
 }
 
 body {
   font-family: "Roboto";
 }
 
-h1 {
+header {
+  border-bottom: 2px solid rgb(85, 6, 6);
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  margin-top: 30px;
+  text-align: center;
 }
 
 section {
+  margin: 4px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -30,16 +41,26 @@ section {
 
 .card {
   padding: 10px;
-  max-width: 40%;
+  width: 40%;
 }
 
-img {
+.card:hover {
+}
+
+.card img {
   height: 90%;
   width: 100%;
   opacity: 1;
+  border-bottom: 3px solid rgb(85, 6, 6);
+  border-right: 3px solid rgb(85, 6, 6);
+  border-top: 3px solid bisque;
+  border-left: 3px solid bisque;
 }
 
-img:hover {
-  opacity: 0.5;
-  box-shadow: 5px 5px 3px green;
+.card img:hover {
+  opacity: 0.7;
+  box-shadow:
+    2px 2px 6px rgb(85, 6, 6),
+    -2px -2px 6px bisque;
+  border-radius: 15px;
 }
