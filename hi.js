@@ -18,7 +18,7 @@ const images = [
 ];
 document.querySelector(".sub-div").innerHTML = `
     <div class = "card">
-        <img 
+        <img
             src="${images[1].src}"
             alt="blah"
         />
