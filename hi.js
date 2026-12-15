@@ -22,7 +22,7 @@ document.querySelector("section").innerHTML = `
           src="${images[0].src}"
           alt="blah"
       />
-      <h3>${images[0].title}</h3>
+      <h3 class="h3">${images[0].title}</h3>
     </article>
         
     <article class="card">
@@ -30,7 +30,7 @@ document.querySelector("section").innerHTML = `
           src="${images[1].src}"
           alt="blah"
       />
-      <h3>${images[1].title}</h3>
+      <h3 class="h3">${images[1].title}</h3>
     </article>
 
     <article class="card">
@@ -38,7 +38,7 @@ document.querySelector("section").innerHTML = `
           src="${images[2].src}"
           alt="blah"
       />
-      <h3>${images[2].title}</h3>
+      <h3 class="h3">${images[2].title}</h3>
     </article>
 
     <article class="card">
@@ -46,7 +46,7 @@ document.querySelector("section").innerHTML = `
           src="${images[2].src}"
           alt="blah"
       />
-      <h3>${images[2].title}</h3>
+      <h3 class="h3">${images[2].title}</h3>
     </article>
   
     <article class="card">
@@ -54,14 +54,53 @@ document.querySelector("section").innerHTML = `
           src="${images[1].src}"
           alt="blah"
       />
-      <h3>${images[1].title}</h3>
+      <h3 class="h3">${images[1].title}</h3>
+    </article>
+
+      <article class="card">
+      <img
+          src="${images[1].src}"
+          alt="blah"
+      />
+      <h3 class="h3">${images[1].title}</h3>
+    </article>
+
+    <article class="card">
+      <img
+          src="${images[2].src}"
+          alt="blah"
+      />
+      <h3 class="h3">${images[2].title}</h3>
+    </article>
+
+    <article class="card">
+      <img
+          src="${images[2].src}"
+          alt="blah"
+      />
+      <h3 class="h3">${images[2].title}</h3>
+    </article>
+  
+    <article class="card">
+      <img
+          src="${images[1].src}"
+          alt="blah"
+      />
+      <h3 class="h3">${images[1].title}</h3>
     </article>
 `;
 
 images.forEach((img) => console.log(img.title));
 
-const firstArt = document.querySelector("article");
+// const firstArt = document.querySelector("article");
 
-firstArt.addEventListener("click", (event) => {
-  console.log(event.target);
+// firstArt.addEventListener("click", (event) => {
+//   console.log(event.target);
+// });
+
+const collectionofImages = document.querySelectorAll("article");
+collectionofImages.forEach((element) => {
+  element.addEventListener("click", (e) => {
+    console.log(e.target)
+  })
 });
