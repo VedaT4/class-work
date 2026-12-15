@@ -16,12 +16,52 @@ const images = [
     tag: "Cat",
   },
 ];
-document.querySelector(".sub-div").innerHTML = `
-    <div class = "card">
-        <img
-            src="${images[1].src}"
-            alt="blah"
-        />
-        <h3>${images[1].title}</h3>
-    </div>
+document.querySelector("section").innerHTML = `
+    <article class="card">
+      <img
+          src="${images[0].src}"
+          alt="blah"
+      />
+      <h3>${images[0].title}</h3>
+    </article>
+        
+    <article class="card">
+      <img
+          src="${images[1].src}"
+          alt="blah"
+      />
+      <h3>${images[1].title}</h3>
+    </article>
+
+    <article class="card">
+      <img
+          src="${images[2].src}"
+          alt="blah"
+      />
+      <h3>${images[2].title}</h3>
+    </article>
+
+    <article class="card">
+      <img
+          src="${images[2].src}"
+          alt="blah"
+      />
+      <h3>${images[2].title}</h3>
+    </article>
+  
+    <article class="card">
+      <img
+          src="${images[1].src}"
+          alt="blah"
+      />
+      <h3>${images[1].title}</h3>
+    </article>
 `;
+
+images.forEach((img) => console.log(img.title));
+
+const firstArt = document.querySelector("article");
+
+firstArt.addEventListener("click", (event) => {
+  console.log(event.target);
+});

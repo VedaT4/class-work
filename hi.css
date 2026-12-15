@@ -16,10 +16,15 @@ img {
 }
 
 header {
+  background-color: rgb(63, 5, 5);
   height: 20vh;
-  border-bottom: 4px solid rgb(85, 6, 6);
+  border-bottom: 2px solid bisque;
   padding: 20px;
   text-align: center;
+}
+
+.heading {
+  background-color: rgb(63, 5, 5);
 }
 
 main {
@@ -49,11 +54,7 @@ section {
   border-right: 3px solid rgb(85, 6, 6);
   border-top: 3px solid bisque;
   border-left: 3px solid bisque;
-}
-
-@keyframes Animation1 {
-  from {}
-  to {}
+  transition: transform 0.4s;
 }
 
 .card img:hover {
@@ -62,15 +63,13 @@ section {
     2px 2px 6px rgb(85, 6, 6),
     -2px -2px 6px bisque;
   border-radius: 15px;
-}
-
-.card img:active {
-  
+  transform: scale(0.95);
 }
 
 footer {
   height: 20vh;
-  border-top: 4px solid rgb(85, 6, 6);
+  border-top: 2px solid bisque;
+  background-color: rgb(63, 5, 5);
   padding: 20px;
   text-align: center;
 }
