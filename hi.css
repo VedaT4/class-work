@@ -86,34 +86,41 @@ footer {
   inset: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(85, 6, 6, 0.384);
-}
-.modal-container {
-  position: relative;
+  background-color: rgba(63, 5, 5, 0.8);
   display: flex;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.modal-container button{
+.modal button {
+  font-size: 40px;
+  background-color: rgba(63, 5, 5, 0);
+  color: bisque;
+  padding: 0;
+  border: none;
+}
+
+.wrapper {
+  width: 60%;
+  position: relative;
+  display: inline-block;
+}
+
+.wrapper button {
   position: absolute;
-}
-/* .modal-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  height: 85%;
-} */
-
-/* .modal-container button {
+  font-size: 20px;
+  bottom: 109%;
+  left: 104%;
 }
 
-.modal img {
-  position: relative;
-  /* left: 50%;
-  max-height: 80%;
-  opacity: 1;
+.wrapper img {
+  border: black solid 10px;
+  width: 100%;
+  height: 100%;
+  display: block;
 } 
-*/
+
+
+
